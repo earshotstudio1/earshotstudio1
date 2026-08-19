@@ -44,4 +44,4 @@ Not everything in my setup is mine, and I'm not going to pretend it is. Alongsid
 
 ### Elsewhere
 
-Portfolio: `[your-portfolio-url]`
+Portfolio: coming soon.
