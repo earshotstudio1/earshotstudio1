@@ -19,7 +19,7 @@ I'm currently looking for a marketing role and available immediately.
 |---|---|
 | [second-brain](https://github.com/earshotstudio1/second-brain) | Telegram capture, transcript processing and vault maintenance. The one that runs every day. |
 | [ai-command-center](https://github.com/earshotstudio1/ai-command-center) | A Flask dashboard that puts every one of these systems on one screen, including a knowledge graph of the vault. |
-| [personal-assistant-agent](https://github.com/earshotstudio1/personal-assistant-agent) | Researches and drafts outreach. Deliberately cannot send anything without me approving it first. |
+| [second-brain-personal-assistant](https://github.com/earshotstudio1/second-brain-personal-assistant) | The assistant half of the second brain. Researches and drafts outreach. Deliberately cannot send anything without me approving it first. |
 | [agent-face-off](https://github.com/earshotstudio1/agent-face-off) | The same app spec, built twice by two different coding agents, with a strict no-peeking rule. Write-up of what happened. |
 | [get-shit-done-orchestrator](https://github.com/earshotstudio1/get-shit-done-orchestrator) | A fork of an open-source workflow tool, adding the idea-triage stage it was missing. |
 
